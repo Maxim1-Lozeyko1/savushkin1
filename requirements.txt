@@ -1,0 +1,22 @@
+# Основные зависимости для приложения
+ttkbootstrap>=1.10.1
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=9.5.0
+
+# YOLOv5 и связанные библиотеки
+yolov5>=7.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+
+# Hugging Face для загрузки моделей
+huggingface_hub>=0.16.0
+transformers>=4.30.0
+
+# Дополнительные зависимости
+matplotlib>=3.7.0
+pandas>=2.0.0
+requests>=2.31.0
+tqdm>=4.65.0
+PyYAML>=6.0
